@@ -1,3 +1,5 @@
+![Utpal Kant Tiwary — Building for learning and play](./profile-banner.svg)
+
 <div align="center">
 
 <img width="200" height="200" alt="Utpal LinkedIn portrait" src="https://github.com/user-attachments/assets/3d6f185f-6ad5-45f8-adba-289540c9af6e" />
@@ -40,6 +42,8 @@
   A TypeScript project for tracking homework. [View repository](https://github.com/nameisutpal/Teacher-Homework-Tracker)
 
   ## Tools & interests
+
+![Godot](https://img.shields.io/badge/Godot-405A80?style=flat-square&logo=godotengine&logoColor=white) ![React](https://img.shields.io/badge/React-27667C?style=flat-square&logo=react&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-6C5273?style=flat-square&logo=firebase&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-225C72?style=flat-square&logo=tailwindcss&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-375B89?style=flat-square&logo=typescript&logoColor=white)
 
   **Game & QA:** Godot, GDScript, Android build testing, feedback and UX
 
