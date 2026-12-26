@@ -50,3 +50,5 @@
   ## Let's connect
 
   I'm open to entry-level opportunities and internships in software development, game development and testing/QA. Let's connect on LinkedIn or by email.
+
+Also on [Instagram](https://www.instagram.com/nameisutpal/) · [YouTube](https://www.youtube.com/@utpalexplains) · [X](https://x.com/nameisutpal)
