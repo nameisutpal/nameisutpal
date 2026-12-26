@@ -1,16 +1,52 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nameisutpal/nameisutpal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="200" height="200" alt="Utpal LinkedIn portrait" src="https://github.com/user-attachments/assets/3d6f185f-6ad5-45f8-adba-289540c9af6e" />
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  # Utpal Kant Tiwary
+
+  **Software development · Game development · Quality assurance**
+
+  Building for learning and play.
+
+  [Featured work](#featured-work) · [LinkedIn](https://www.linkedin.com/in/utpal-kant-tiwary/) · [Email](mailto:theinfinitequestofficial@gmail.com)
+
+  </div>
+
+  ---
+
+  ## About me
+
+  I'm an MCA student at IGNOU and a BCA graduate from BHU. I'm interested in software development, game development and QA, and enjoy turning ideas into usable features, testing builds and improving UX.
+
+  [Visit my portfolio](https://my-portfolio-eta-sandy-6tmova8mfl.vercel.app/)
+
+  ## Featured work
+
+  ### 🎮 Bangle Bazaar · Work in progress
+
+  An Android story-driven puzzle and business simulation in development with Godot and GDScript, combining a planned 500-level campaign, story progression, 3D driving and an in-game economy. I share build logs and testing lessons on LinkedIn.
+
+  ### 🧠 AI Learning Dashboard
+
+  An AI learning platform with tutoring, quizzes, notes and study planning. Built with React, Firebase and OpenRouter. [View repository](https://github.com/nameisutpal/ai-learning-dashboard)
+
+  ### 🌐 My Portfolio
+
+  A personal site showcasing projects, skills and my creator/developer journey, built with React, Vite and Tailwind CSS. [View repository](https://github.com/nameisutpal/my-portfolio)
+
+  ### 📚 Teacher Homework Tracker
+
+  A TypeScript project for tracking homework. [View repository](https://github.com/nameisutpal/Teacher-Homework-Tracker)
+
+  ## Tools & interests
+
+  **Game & QA:** Godot, GDScript, Android build testing, feedback and UX
+
+  **Web:** React, Vite, Tailwind CSS, Firebase, WordPress
+
+  **Foundations:** Git & GitHub, Java, Python, SQL, Excel, Power BI
+
+  ## Let's connect
+
+  I'm open to entry-level opportunities and internships in software development, game development and testing/QA. Let's connect on LinkedIn or by email.
